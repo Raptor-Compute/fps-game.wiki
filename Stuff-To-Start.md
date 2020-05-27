@@ -6,4 +6,6 @@ Tings
 5. Also making the enemy character
 6. coming up with the theme and setting behind the whole game
 
+Storyline and multiplayer should be what we do closer to the end ~Ryan
+
 This is just a short list that I made of Things that there is a chance at being possible as small first steps.
